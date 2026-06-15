@@ -66,12 +66,14 @@ msgid ""
 "Fill in this with a message for the customer to confirm the order as payment "
 "will be skipped."
 msgstr ""
+"Remplissez ce champ avec un message destiné au client pour confirmer la commande, "
+"car le paiement sera ignoré."
 
 #. module: website_sale_checkout_skip_payment
 #: model:ir.model.fields,field_description:website_sale_checkout_skip_payment.field_res_config_settings__website_sale_checkout_payment_skip_message
 #: model:ir.model.fields,field_description:website_sale_checkout_skip_payment.field_website__website_sale_checkout_payment_skip_message
 msgid "Message displayed instead of payment methods."
-msgstr ""
+msgstr "Message affiché à la place des méthodes de paiement."
 
 #. module: website_sale_checkout_skip_payment
 #: model_terms:ir.ui.view,arch_db:website_sale_checkout_skip_payment.res_config_settings_view_form
@@ -79,6 +81,7 @@ msgid ""
 "Message shown to the user during the payment step when payment will be "
 "skipped"
 msgstr ""
+"Message affiché à l'utilisateur lors de l'étape de paiement lorsque le paiement sera ignoré"
 
 #. module: website_sale_checkout_skip_payment
 #: model_terms:ir.ui.view,arch_db:website_sale_checkout_skip_payment.res_config_settings_view_form
@@ -96,7 +99,7 @@ msgstr ""
 #. module: website_sale_checkout_skip_payment
 #: model_terms:ir.ui.view,arch_db:website_sale_checkout_skip_payment.res_config_settings_view_form
 msgid "Sale Checkout Payment Skip Message"
-msgstr ""
+msgstr "Message de contournement du paiement lors du passage en caisse des ventes"
 
 #. module: website_sale_checkout_skip_payment
 #: model_terms:ir.ui.view,arch_db:website_sale_checkout_skip_payment.res_config_settings_view_form
@@ -118,7 +121,7 @@ msgstr "Sauter l'étape de paiement sur la boutique en ligne"
 #. odoo-python
 #: code:addons/website_sale_checkout_skip_payment/models/website.py:0
 msgid "The payment step will be skipped. You can confirm the order."
-msgstr ""
+msgstr "L’étape de paiement sera ignorée. Vous pouvez confirmer la commande."
 
 #. module: website_sale_checkout_skip_payment
 #: model:ir.model,name:website_sale_checkout_skip_payment.model_website
